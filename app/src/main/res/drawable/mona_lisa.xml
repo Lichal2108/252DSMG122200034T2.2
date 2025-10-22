@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Background -->
+    <path
+        android:fillColor="#8d6e63"
+        android:pathData="M0,0 L200,0 L200,200 L0,200 Z" />
+    
+    <!-- Portrait frame -->
+    <path
+        android:fillColor="#5d4037"
+        android:pathData="M20,20 L180,20 L180,180 L20,180 Z" />
+    
+    <!-- Portrait background -->
+    <path
+        android:fillColor="#8d6e63"
+        android:pathData="M30,30 L170,30 L170,170 L30,170 Z" />
+    
+    <!-- Face -->
+    <path
+        android:fillColor="#ffcdd2"
+        android:pathData="M70,60 A30,40 0 1,1 130,60 A30,40 0 1,1 70,60 Z" />
+    
+    <!-- Hair -->
+    <path
+        android:fillColor="#5d4037"
+        android:pathData="M60,50 Q100,30 140,50 Q100,70 60,50 Z" />
+    
+    <!-- Eyes -->
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M85,75 A8,5 0 1,1 95,75 A8,5 0 1,1 85,75 Z" />
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M105,75 A8,5 0 1,1 115,75 A8,5 0 1,1 105,75 Z" />
+    
+    <!-- Eyebrows -->
+    <path
+        android:fillColor="#5d4037"
+        android:pathData="M80,70 Q90,68 100,70" />
+    <path
+        android:fillColor="#5d4037"
+        android:pathData="M100,70 Q110,68 120,70" />
+    
+    <!-- Nose -->
+    <path
+        android:fillColor="#ffcdd2"
+        android:pathData="M95,85 L105,85 L100,95 Z" />
+    
+    <!-- Mouth -->
+    <path
+        android:fillColor="#d32f2f"
+        android:pathData="M90,105 A10,5 0 1,1 110,105 A10,5 0 1,1 90,105 Z" />
+    
+    <!-- Neck -->
+    <path
+        android:fillColor="#ffcdd2"
+        android:pathData="M85,100 L115,100 L110,120 L90,120 Z" />
+    
+    <!-- Dress -->
+    <path
+        android:fillColor="#3e2723"
+        android:pathData="M75,120 L125,120 L130,140 L70,140 Z" />
+    
+    <!-- Arms -->
+    <path
+        android:fillColor="#ffcdd2"
+        android:pathData="M75,120 L70,140 L80,140 Z" />
+    <path
+        android:fillColor="#ffcdd2"
+        android:pathData="M125,120 L120,140 L130,140 Z" />
+</vector>
